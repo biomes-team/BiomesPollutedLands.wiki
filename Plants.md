@@ -128,6 +128,7 @@ A species of birch trees that have managed to survive and adapt to poisonous env
 
 
 ## Clawhand citron
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Plant/ClawhandCitron/ClawhandCitron.png)
 
 A fast-growing species of citrus tree. Its fruits grow in a strange clawed shape.
 

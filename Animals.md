@@ -97,7 +97,7 @@ While passive in nature, this creature still has potent defenses. Its spiky plat
 
 ## Bilious varog
 
-![Bilious varog]( "Bilious varog")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/BiliousVarog/BiliousVarog_east.png)
 
 Adapted to disgustingly toxic waters, this relative of the common crocodile is highly dangerous when hungry. Alongside its razor sharp teeth, its powerful jaws also contain acid glands for drooling acid onto prey.
 
@@ -206,7 +206,7 @@ Adapted to disgustingly toxic waters, this relative of the common crocodile is h
 
 ## Bloodletter petrel
 
-![Bloodletter petrel]( "Bloodletter petrel")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/BloodletterPetrel/BloodletterPetrel_east.png)
 
 Uniquely adapted amongst the other wild creatures in polluted environments. Rather than feeding off potentially toxic flesh or plant matter, it instead prefers to feed off the blood of its prey.
 
@@ -315,7 +315,7 @@ Uniquely adapted amongst the other wild creatures in polluted environments. Rath
 
 ## Bunkerbug
 
-![Bunkerbug]( "Bunkerbug")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/BunkerBug/BunkerBug_east.png)
 
 Whether it is engineered or mutated from a wild animal is unknown, but this massive insect-like creature can use its powerful claws to rend its way through steel almost as easily as flesh and bone. It does not breed in captivity.
 
@@ -410,7 +410,7 @@ Whether it is engineered or mutated from a wild animal is unknown, but this mass
 
 ## Carrion vulture
 
-![Carrion vulture]( "Carrion vulture")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/CarrionVulture/CarrionVulture_east.png)
 
 An eater of dead flesh, this bird will flock en masse to rotting corpses before bothering to hunt live prey.
 
@@ -509,179 +509,9 @@ An eater of dead flesh, this bird will flock en masse to rotting corpses before 
 **Melee dodge chance:** 0%
 
 
-## Domesticated pustule hornet
-
-![Domesticated pustule hornet]( "Domesticated pustule hornet")
-
-Predatory and dangerous, these hornets release toxic gas should they be harmed or killed. They defend their hives and their queen with considerable ferocity baked up by stings laced with potent neurotoxin.
-
-They do not reproduce outside of their hives and give very little meat or chitin. This variety is loyal to the domesticated queen.
-
-### Basics
-
-**Market value:** $10
-
-**Flammability:** 70%
-
-**Meat amount:** 45
-
-**Leather amount:** 20
-
-**Leather type:** Fragile chitin
-
-**Toxic resistance:** 100%
-
-**Toxic environment resistance:** 100%
-
-**Max nutrition:** 0.32
-
-**Movement:** Flying
-
-**Move speed:** 4.00 c/s
-
-**Trainability:** Advanced
-
-**Growth:** 100%
-
-**Filth rate:** 1.0
-
-**Carrying capacity:** 24
-
-**Pack animal:** No
-
-**Race:** Domesticated pustule hornet
-
-**Wildness:** 30%
-
-**Blocked by fences:** No
-
-**Max comfortable temperature:** 158.0F
-
-**Min comfortable temperature:** -76.0F
-
-**Immunity gain speed:** 100%
-
-**Life expectancy:** 2
-
-**Pain shock threshold:** 80%
-
-**Food consumption:** 0.18
-
-**Diet:** Raw meat, corpses, animal products, meals, processed foods, kibble
-
-**Minimum handling skill:** 2
-
-**Revenge chance on tame fail:** 0%
-
-**Revenge chance on harm:** 50%
-
-**Body size:** 0.32
-
-### Animal productivity
-
-**Litter size:** 1~2
-
-**Growth time:** 13 days
-
-**Adult meat amount:** 45
-
-**Meat per day during growth:** 3.36
-
-### Combat
-
-**Melee DPS:** 0.69 ( 3.05 x 62% / 2.75 )
-
-**Melee armor penetration:** 4.6%
-
-**Melee dodge chance:** 0%
-
-
-## Domesticated pustule hornet queen
-
-![Domesticated pustule hornet queen]( "Domesticated pustule hornet queen")
-
-Unlike most other insect queens, this matriarch is very dangerous. She is nearly as fast as her spawn and packs a greater punch with her stings. Her stings inject a more potent version her species' neurotoxin, allowing for her swarm to quickly overpower anything living in their way.
-
-### Basics
-
-**Market value:** $150
-
-**Flammability:** 70%
-
-**Meat amount:** 140
-
-**Leather amount:** 40
-
-**Leather type:** Fragile chitin
-
-**Toxic resistance:** 100%
-
-**Toxic environment resistance:** 100%
-
-**Movement:** Flying
-
-**Move speed:** 3.00 c/s
-
-**Trainability:** None
-
-**Growth:** 100%
-
-**Filth rate:** 1.0
-
-**Carrying capacity:** 75
-
-**Pack animal:** No
-
-**Race:** Pustule hornet queen
-
-**Wildness:** 10%
-
-**Blocked by fences:** No
-
-**Max comfortable temperature:** 158.0F
-
-**Min comfortable temperature:** -76.0F
-
-**Immunity gain speed:** 100%
-
-**Life expectancy:** 4
-
-**Pain shock threshold:** 80%
-
-**Food consumption:** 0.18
-
-**Diet:** Raw meat, corpses, meals, processed foods, kibble
-
-**Minimum handling skill:** 0
-
-**Revenge chance on tame fail:** 0%
-
-**Revenge chance on harm:** 50%
-
-**Body size:** 1.00
-
-### Animal productivity
-
-**Litter size:** 1~2
-
-**Growth time:** 13 days
-
-**Adult meat amount:** 140
-
-**Meat per day during growth:** 10.5
-
-### Combat
-
-**Melee DPS:** 1.18 ( 3.8 x 62% / 2 )
-
-**Melee armor penetration:** 5.7%
-
-**Melee dodge chance:** 0%
-
-
 ## Famine locust
 
-![Famine locust]( "Famine locust")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/SwarmingLocust/SwarmingLocust_east.png)
 
 While small and weak, the famine locust can devastate colonies as easily as any raiders as they devour their way through fields of crops.
 
@@ -784,7 +614,7 @@ While small and weak, the famine locust can devastate colonies as easily as any 
 
 ## Fenrid stoat
 
-![Fenrid stoat]( "Fenrid stoat")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/FenridStoat/FenridStoat_east.png)
 
 A large species of mustelid that can survive both toxic habitats as well as fights with most other native predators. Its preferred prey is varmots and they are often tamed for the express purpose of keeping varmots out of farms and granaries.
 
@@ -881,7 +711,7 @@ A large species of mustelid that can survive both toxic habitats as well as figh
 
 ## Gastro toad
 
-![Gastro toad]( "Gastro toad")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/GastroToad/GastroToad_east.png)
 
 A funny looking toad bigger than some rabbits. It uses its sticky acidic tongue and wide maw to snag small prey. Some waster colonies tame and raise them for their meat as well as the drug-like bile they produce.
 
@@ -1004,7 +834,7 @@ A funny looking toad bigger than some rabbits. It uses its sticky acidic tongue 
 
 ## Glowtail
 
-![Glowtail]( "Glowtail")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/Glowtail/Glowtail_east.png)
 
 A small lizard adapted to toxic environments, it uses its glowing tail tip to lure in flying insects to eat. It's considered rather cute by denizens of polluted lands and is often kept as both pet and pest control, much like a cat.
 
@@ -1121,7 +951,7 @@ A small lizard adapted to toxic environments, it uses its glowing tail tip to lu
 
 ## Lyncus seal
 
-![Lyncus seal]( "Lyncus seal")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/LyncusSeal/LyncusSeal_east.png)
 
 Intelligent but territorial when it comes to its own species, lyncus seal males will try to kill each other almost on sight. Clubbing its babies is not a good idea.
 
@@ -1210,7 +1040,7 @@ Intelligent but territorial when it comes to its own species, lyncus seal males 
 
 ## Maligoat
 
-![Maligoat]( "Maligoat")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/Maligoat/MaligoatMale_east.png)
 
 Naturally so hideous and maligned for its looks that it makes people flinch and cringe on sight, it is not often kept as a farm animal. For those that do so however, it produces milk of a high quality not seen elsewhere.
 
@@ -1309,90 +1139,9 @@ Naturally so hideous and maligned for its looks that it makes people flinch and 
 **Melee dodge chance:** 0%
 
 
-## Mantrap
-
-![Mantrap]( "Mantrap")
-
-Massive compared to its progenitor, the venus flytrap, the mantrap is named such due to its ability to snag prey the size of humans. This variant has managed to develop proto-feet and can move very slowly to more food-rich environments. This all tends to terrify people.
-
-### Basics
-
-**Market value:** $200
-
-**Flammability:** 70%
-
-**Meat amount:** 0
-
-**Leather type:** Toxic chitin
-
-**Toxic resistance:** 40%
-
-**Toxic environment resistance:** 100%
-
-**Max nutrition:** 0.77
-
-**Movement:** Terrestrial
-
-**Move speed:** 0.15 c/s
-
-**Trainability:** None
-
-**Sex:** Female
-
-**Filth rate:** 0.0
-
-**Carrying capacity:** 58
-
-**Pack animal:** No
-
-**Race:** Mantrap
-
-**Wildness:** 99%
-
-**Blocked by fences:** No
-
-**Max comfortable temperature:** 158.0F
-
-**Min comfortable temperature:** 50.0F
-
-**Immunity gain speed:** 100%
-
-**Life expectancy:** 7
-
-**Pain shock threshold:** 80%
-
-**Food consumption:** 0.08
-
-**Diet:** Raw meat, corpses, meals, processed foods, kibble
-
-**Minimum handling skill:** 10
-
-**Revenge chance on tame fail:** 0%
-
-**Revenge chance on harm:** 5%
-
-**Body size:** 0.77
-
-### Animal productivity
-
-**Adult meat amount:** 0
-
-### Combat
-
-**Melee DPS:** 0.00 ( 0 x 62% / 1 )
-
-**Melee armor penetration:** 0%
-
-**Melee dodge chance:** 0%
-
-### Biome commonality
-
-**Tropical rainforest:** 0.009 %
-
-
 ## Megakrill
 
-![Megakrill]( "Megakrill")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/Megakrill/Megakrill_east.png)
 
 While much larger than traditional krill, the megakrill is nearly as harmless. It eats algae and the like from polluted ponds and rivers. Some colonies keep swarms of them in ponds as emergency food.
 
@@ -1499,7 +1248,7 @@ While much larger than traditional krill, the megakrill is nearly as harmless. I
 
 ## Megaphorid
 
-![Megaphorid]( "Megaphorid")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/Megaphorid/Megaphorid_east.png)
 
 A glass cannon of an creature, this disgusting bug attacks animals many times its size and tends to die in the process. Unbeknownst to the attacked, they have usually been injected with the phorid's young, which will slowly devour them from the inside out. It can survive in all but the most cold and barren environments.
 
@@ -1606,92 +1355,9 @@ A glass cannon of an creature, this disgusting bug attacks animals many times it
 **Tundra:** 0.062 %
 
 
-## Megaphorid maggot
-
-![Megaphorid maggot]( "Megaphorid maggot")
-
-The larval form of the megaphorid fly. It is extremely ravenous and not very dangerous on its own, but they are rarely if ever found as such. They are most often found having burst out of an infected animal.
-
-### Basics
-
-**Market value:** $75
-
-**Flammability:** 70%
-
-**Meat amount:** 27
-
-**Leather amount:** 1
-
-**Leather type:** Fragile chitin
-
-**Toxic resistance:** 40%
-
-**Toxic environment resistance:** 100%
-
-**Max nutrition:** 0.08
-
-**Movement:** Terrestrial
-
-**Move speed:** 1.50 c/s
-
-**Trainability:** None
-
-**Growth:** 85%
-
-**Filth rate:** 2.0
-
-**Carrying capacity:** 12
-
-**Pack animal:** No
-
-**Race:** Megaphorid maggot
-
-**Wildness:** 100%
-
-**Blocked by fences:** No
-
-**Max comfortable temperature:** 140.0F
-
-**Min comfortable temperature:** -13.0F
-
-**Immunity gain speed:** 100%
-
-**Life expectancy:** 0
-
-**Pain shock threshold:** 80%
-
-**Food consumption:** 2.4
-
-**Diet:** Vegetables, raw meat, corpses, seeds, meals, processed foods, liquor, kibble
-
-**Minimum handling skill:** 10
-
-**Revenge chance on tame fail:** 5%
-
-**Revenge chance on harm:** 40%
-
-**Body size:** 0.16
-
-### Animal productivity
-
-**Growth time:** 6 days
-
-**Adult meat amount:** 45
-
-**Meat per day during growth:** 7.47
-
-### Combat
-
-**Melee DPS:** 1.16 ( 3.75 x 62% / 2 )
-
-**Melee armor penetration:** 5.6%
-
-**Melee dodge chance:** 0%
-
-
 ## Megaroach
 
-![Megaroach]( "Megaroach")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/Megaroach/Megaroach_east.png)
 
 This small, solitary roach can survive in nearly any polluted environment. While most roaches are considered pests, this species actually keeps colonies it lives in cleaner by chowing down on all kinds of filth.
 
@@ -1818,7 +1484,7 @@ This small, solitary roach can survive in nearly any polluted environment. While
 
 ## Mucklurker catfish
 
-![Mucklurker catfish]( "Mucklurker catfish")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/MucklurkerCatfish/MucklurkerCatfish_east.png)
 
 Huge yet slow, the mucklurker catfish waits along the filthy bottom of waterways for its prey to come to it, luring them in using the glowing tips of its whiskers.
 
@@ -1927,7 +1593,7 @@ Huge yet slow, the mucklurker catfish waits along the filthy bottom of waterways
 
 ## Mutagenic norphea
 
-![Mutagenic norphea]( "Mutagenic norphea")
+![](https://github.com/biomes-team/BiomesPollutedLands/tree/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/MutagenicNorphea)
 
 This unique insectoid's body is so adapted to environmental toxins that it cannot survive without them. It periodically produces a liquid that can induce mutations in humans.
 
@@ -2064,7 +1730,7 @@ This unique insectoid's body is so adapted to environmental toxins that it canno
 
 ## Mutating tumorfish
 
-![Mutating tumorfish]( "Mutating tumorfish")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/MutatingTumorfish/MutatingTumorfish_Stage3_east.png)
 
 The adult form of the tumorfish. Now adapted to an amphibious lifestyle, it can hunt in water as well as on land. Despite still being quite fishy, it can move with surprising dexterity out of water.
 
@@ -2173,7 +1839,7 @@ The adult form of the tumorfish. Now adapted to an amphibious lifestyle, it can 
 
 ## Mutating tumorfish fry
 
-![Mutating tumorfish fry]( "Mutating tumorfish fry")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/MutatingTumorfish/MutatingTumorfish_Stage2_east.png)
 
 The second life stage of the tumorfish. It is now bigger and omnivorous, strong enough to hunt when necessary.
 
@@ -2272,7 +1938,7 @@ The second life stage of the tumorfish. It is now bigger and omnivorous, strong 
 
 ## Mutating tumorfish spawn
 
-![Mutating tumorfish spawn]( "Mutating tumorfish spawn")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/MutatingTumorfish/MutatingTumorfish_Stage1_east.png)
 
 The first stage of the tumorfish life cycle. It is still fully aquatic and quite weak.
 
@@ -2367,7 +2033,7 @@ The first stage of the tumorfish life cycle. It is still fully aquatic and quite
 
 ## Polluwog
 
-![Polluwog]( "Polluwog")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/GastroToad/Polluwog_east.png)
 
 The larval form of the gastro toad. It lives in the disgusting waters of polluted biomes, feeding off any detritus and plants it can reach. It often lives in large groups.
 
@@ -2476,7 +2142,7 @@ The larval form of the gastro toad. It lives in the disgusting waters of pollute
 
 ## Pustule hornet
 
-![Pustule hornet]( "Pustule hornet")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/PustuleHornet/PustuleHornet_east.png)
 
 Predatory and dangerous, these wasps release toxic gas should they be killed. They defend their hives and their queen with considerable ferocity baked up by stings laced with potent neurotoxin.
 
@@ -2565,7 +2231,7 @@ They do not reproduce outside of their hives and give very little meat or chitin
 
 ## Pustule hornet
 
-![Pustule hornet]( "Pustule hornet")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/PustuleHornet/PustuleHornet_east.png)
 
 Predatory and dangerous, these hornets release toxic gas should they be harmed or killed. They defend their hives and their queen with considerable ferocity baked up by stings laced with potent neurotoxin.
 
@@ -2652,7 +2318,7 @@ They do not reproduce outside of their hives and give very little meat or chitin
 
 ## Pustule hornet queen
 
-![Pustule hornet queen]( "Pustule hornet queen")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/PustuleHornetQueen/PustuleHornetQueen_east.png)
 
 Unlike most other insect queens, this matriarch is very dangerous. She is nearly as fast as her spawn and packs a greater punch with her stings. Her stings inject a more potent version her species' neurotoxin, allowing for her swarm to quickly overpower anything living in their way.
 
@@ -2735,7 +2401,7 @@ Unlike most other insect queens, this matriarch is very dangerous. She is nearly
 
 ## Sacapillar
 
-![Sacapillar]( "Sacapillar")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/SacaPillar/SacaPillar_east.png)
 
 Timid by nature, this larva-like bug has a large thorax filled with putrescent gasses, allowing it to move about and escape attackers while barely touching the ground. It releases these gasses when attacked, often allowing it to escape unharmed.
 
@@ -2836,7 +2502,7 @@ Timid by nature, this larva-like bug has a large thorax filled with putrescent g
 
 ## Screecher
 
-![Screecher]( "Screecher")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/Screecher/Screecher_east.png)
 
 Mutated by pollution, this corvid has gained the ability to stun its prey using its cries while it attacks. It tends to hunt in packs.
 
@@ -2935,7 +2601,7 @@ Mutated by pollution, this corvid has gained the ability to stun its prey using 
 
 ## Sludge crawler
 
-![Sludge crawler]( "Sludge crawler")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/SludgeCrawler/SludgeCrawler_east.png)
 
 A gigantic mutant snail with two heads. It uses its unique slime for defense, as it rapidly hardens into something akin to biological cement.
 
@@ -3078,7 +2744,7 @@ A gigantic mutant snail with two heads. It uses its unique slime for defense, as
 
 ## Smog caterpillar
 
-![Smog caterpillar]( "Smog caterpillar")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/SmogMoth/Smogapillar_east.png)
 
 The larval form of the smog moth. To deter predators, it uses toxic colors.
 
@@ -3177,7 +2843,7 @@ The larval form of the smog moth. To deter predators, it uses toxic colors.
 
 ## Smog moth
 
-![Smog moth]( "Smog moth")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/SmogMoth/SmogMoth_east.png)
 
 A large moth with wings with markings that glow faintly in the dark. This creature uses its bioluminescent abdomen to lure in prey.
 
@@ -3286,7 +2952,7 @@ A large moth with wings with markings that glow faintly in the dark. This creatu
 
 ## Smog pupa
 
-![Smog pupa]( "Smog pupa")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/SmogMoth/SmogPupa_east.png)
 
 The pupal form of the smog moth. While immobile, its hard shell and terrible taste protects it from most predators.
 
@@ -3369,7 +3035,7 @@ The pupal form of the smog moth. While immobile, its hard shell and terrible tas
 
 ## Swarmcaller
 
-![Swarmcaller]( "Swarmcaller")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/Swarmcaller/Swarmcaller_east.png)
 
 Found only in polluted areas, this insectoid feeds on otherwise inedible toxic waste. Unfortunately for any humanoids around it, eating said waste tends to lure in other insectoids.
 
@@ -3494,7 +3160,7 @@ Found only in polluted areas, this insectoid feeds on otherwise inedible toxic w
 
 ## Tainted turtle
 
-![Tainted turtle]( "Tainted turtle")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/TaintedTurtle/TaintedTurtle_east.png)
 
 A mutated turtle that can withstand the noxious waters of polluted biomes. It cannot however survive its own toxin-filled sacs bursting due to high stress.
 
@@ -3603,7 +3269,7 @@ A mutated turtle that can withstand the noxious waters of polluted biomes. It ca
 
 ## Tox-wool sheep
 
-![Tox-wool sheep]( "Tox-wool sheep")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/ToxwoolSheep/ToxwoolSheepMale_east.png)
 
 Most sheep produce wool, but only this breed produces wool that absorbs toxins, allowing unmodified humans to survive for longer in polluted lands were they to wear clothes made from it.
 
@@ -3718,7 +3384,7 @@ Most sheep produce wool, but only this breed produces wool that absorbs toxins, 
 
 ## Triple snapper
 
-![Triple snapper]( "Triple snapper")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/TripleSnapper/TripleSnapper_east.png)
 
 With three heads comes the ability to attack fast and see in almost every direction. The triple snapper is an apex predator of polluted waters. It cannot, however, move very fast on land.
 
@@ -3835,7 +3501,7 @@ With three heads comes the ability to attack fast and see in almost every direct
 
 ## Varmot
 
-![Varmot]( "Varmot")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/Varmot/Varmot_east.png)
 
 A small herbivore that can often be found near human settlements in colder climates For some reason, it tries to get towards human crops and stored food before any local plants.
 
@@ -3936,7 +3602,7 @@ A small herbivore that can often be found near human settlements in colder clima
 
 ## Waste hound
 
-![Waste hound]( "Waste hound")
+![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/Wastehound/Wastehound_east.png)
 
 Despite its gaunt and somewhat haggard appearance, the wastehound is both agile and potentially dangerous for anyone that angers one, even moreso should it have a pack backing it up. Its speed is enhanced by the toxins found in pollution.
 

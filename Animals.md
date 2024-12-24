@@ -1,6 +1,6 @@
 ## Barbed pangolin
 
-![Barbed pangolin]( "Barbed pangolin")
+![Barbed Pangolin](https://github.com/biomes-team/BiomesPollutedLands/blob/main/Textures/BMT_PollutedLands/Things/Animal/BarbedPangolin/BarbedPangolin_east.png "Barbed Pangolin"
 
 While passive in nature, this creature still has potent defenses. Its spiky plating has barbed edges, causing pain and bleeding to anything that tries to attack it and its tongue is covered with organic neurotoxins that cause rapid paralysis.
 

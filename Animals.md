@@ -2403,7 +2403,7 @@ Unlike most other insect queens, this matriarch is very dangerous. She is nearly
 
 ![](https://github.com/biomes-team/BiomesPollutedLands/blob/6f24235b705ea58f711aa13714cdfbe8c22def57/Textures/BMT_PollutedLands/Things/Animal/SacaPillar/SacaPillar_east.png)
 
-Timid by nature, this larva-like bug has a large thorax filled with putrescent gasses, allowing it to move about and escape attackers while barely touching the ground. It releases these gasses when attacked, often allowing it to escape unharmed.
+Timid by nature, this larva-like bug has a large thorax filled with putrescent gasses, allowing it to move about and escape attackers while barely touching the ground. It releases these gasses when attacked, often allowing it to escape unharmed. The gasses it contains also permit it to carry large loads, and many colonies in polluted areas use them as ridable pack animals.
 
 ### Basics
 
